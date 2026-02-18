@@ -47,7 +47,7 @@ function App() {
         onClick={onhandleclick}
       ></MyButton>
       <MyButton
-        name="login"
+        name="Geeth"
         count={count}
         onClick={onhandleclickminus}
       ></MyButton>
